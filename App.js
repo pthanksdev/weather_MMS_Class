@@ -4,10 +4,15 @@ import { Button, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import {Ionicons, FontAwesome} from "@expo/vector-icons";
 import PrimaryButton from "./components/ui/PrimaryButton";
+import AddWeatherModel from "./components/ui/AddWeatherModel";
 
 export default function App() {
 
   const [isModelOpen, setIsModelOpen] = useState(false);
+
+  function handleAddWeather() {
+    setIsModelOpen(true); 
+  }
 
   return (
     <LinearGradient style={styles.rootcontainer} colors={["skyblue", "blue"]}>
@@ -20,7 +25,7 @@ export default function App() {
         </View>
         {isModel && (
           <View>
-          
+          <AddWeatherModel open={isModelOpen} />
         </View>
         )}
       </SafeAreaView>

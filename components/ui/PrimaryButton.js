@@ -1,7 +1,7 @@
 import { Pressable } from "react-native";
 
 export default function PrimaryButton({ children, onPress, style }) {
-  return <Pressable style={[styles.buttoncontainer, style]}>{children}</Pressable>;
+  return <Pressable onPress={onPress} style={[styles.buttoncontainer, style]}>{children}</Pressable>;
 }
 
 const styles = StyleSheet.create({
@@ -13,4 +13,5 @@ const styles = StyleSheet.create({
     padding: 15,
     backgroundColor: "blue",
   },
-});
+}); 
+   
