@@ -1,20 +1,38 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { LinearGradient } from "expo-linear-gradient";
+import { StatusBar } from "expo-status-bar";
+import { Button, StyleSheet, Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import {Ionicons, FontAwesome} from "@expo/vector-icons";
+import PrimaryButton from "./components/ui/PrimaryButton";
 
 export default function App() {
+
+  con
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <LinearGradient style={styles.rootcontainer} colors={["skyblue", "blue"]}>
+      <SafeAreaView>
+        <View>
+          <PrimaryButton style={styles.buttoncontainer}>
+            <Ionicons name="add" size={24} color="white" />
+            <Text style={{color:"white", fontSize: 26}}>Add Weather</Text>
+          </PrimaryButton>
+        </View>
+        <View>
+
+        </View>
+      </SafeAreaView>
+    </LinearGradient>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  rootcontainer: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+  },
+
+  buttoncontainer: {
+    marginVertical: 20,
+    marginHorizontal: 20,
   },
 });
