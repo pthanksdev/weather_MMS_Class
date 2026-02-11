@@ -7,7 +7,7 @@ import PrimaryButton from "./components/ui/PrimaryButton";
 
 export default function App() {
 
-  con
+  const [isModelOpen, setIsModelOpen] = useState(false);
 
   return (
     <LinearGradient style={styles.rootcontainer} colors={["skyblue", "blue"]}>
@@ -18,9 +18,11 @@ export default function App() {
             <Text style={{color:"white", fontSize: 26}}>Add Weather</Text>
           </PrimaryButton>
         </View>
-        <View>
-
+        {isModel && (
+          <View>
+          
         </View>
+        )}
       </SafeAreaView>
     </LinearGradient>
   );
